@@ -227,6 +227,13 @@
             color: #00ff88;
             text-decoration: none;
         }
+
+        /* Phone layout */
+        @media (max-width: 700px) {
+            .stats-grid { grid-template-columns: 1fr; width: 100%; max-width: 100%; padding: 0 16px; }
+            .stat-card { min-width: 0; }
+            .stat-card h3 { font-size: 1.25rem; }
+        }
     </style>
 </head>
 <body>
